@@ -11,16 +11,16 @@ CRC Cards Updated As Of (11-01-2022):
 
 * Recipes
 
-     <img src="https://user-images.githubusercontent.com/113879588/199333796-dd47356d-5c13-4322-94b2-cd0fc731a60b.png" width="700" height="500">
+     <img src="https://user-images.githubusercontent.com/113879588/199333796-dd47356d-5c13-4322-94b2-cd0fc731a60b.png" width="600" height="400">
 
 
 * Meal Plan
 
-     <img src="https://user-images.githubusercontent.com/113879588/199333873-fef18c19-64cd-484c-bf8f-0c7fe829ec4a.png" width="700" height="500">
+     <img src="https://user-images.githubusercontent.com/113879588/199333873-fef18c19-64cd-484c-bf8f-0c7fe829ec4a.png" width="600" height="400">
 
 * Shopping List
 
-     <img src="https://user-images.githubusercontent.com/113879588/199334438-33dab154-1a52-4738-98a2-c297dc0988df.png" width="700" height="500">
+     <img src="https://user-images.githubusercontent.com/113879588/199334438-33dab154-1a52-4738-98a2-c297dc0988df.png" width="600" height="400">
 
 
 

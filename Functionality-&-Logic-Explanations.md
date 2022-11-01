@@ -18,4 +18,6 @@ Sorting Functionality:
 
 Homescreen:
 
-<image src = "https://user-images.githubusercontent.com/91110170/199352907-f88e8c80-48d8-4828-ac73-d0ff51890a0a.png" width="100 height="400">
+<image src= "https://user-images.githubusercontent.com/91110170/199352907-f88e8c80-48d8-4828-ac73-d0ff51890a0a.png" width="150" height="280">
+
+- (Insert text here)

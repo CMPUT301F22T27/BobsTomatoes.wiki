@@ -1,6 +1,6 @@
 Welcome to the BobsTomatoes wiki!
 
-<img src="https://user-images.githubusercontent.com/113879588/199335271-1dddccb5-fc38-4804-810b-f056a6315a9e.png" width="250" height="200">
+<img src="https://media.discordapp.net/attachments/889877478032695336/1037122371015950486/unknown.png?width=331&height=588" width="250" height="300">
 
 * Members:
 

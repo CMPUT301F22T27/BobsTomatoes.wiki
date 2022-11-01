@@ -5,9 +5,9 @@
 Adding Functionality:
 - The large addition symbol button in the bottom middle of our app design will be used to create new ingredients, recipes, meal plans, and to add ingredients to the shopping list. Once the button is clicked it will provide the options to create one of the previously mentioned items, the user will then select one of them to create, and then in a newly opened fragment, will need to fill in the attributes of the specific thing they are creating. For instance, if the user chose to create a new ingredient, the user would then be asked to fill in all of the following attributes for the ingredient; it's description, date, location, amount, unit, and category. After all of the attributes have been filled in by the user, they will press a done button, that will then create the item they specified on the respective page for it (i.e. a newly made ingredient will now be viewable on the ingredient page accessible by the navigation taskbar).
 
-
-
+&nbsp;
 
 <img src= "https://user-images.githubusercontent.com/91110170/199346251-01a8ab42-21e6-44ca-9fe6-461a08771043.png" width="200" height="150">
 
 Sorting Functionality:
+- The sorting menu in the top right of the activities that require sorting (ingredients & recipes), are clickable drop down menus that will include the two sorting methods (alphabetical & expiry date). The alphabetical sort will sort from A-Z in a top to bottom fashion and the expiry date sort will sort the ingredients or recipes by the earliest date to the latest date.

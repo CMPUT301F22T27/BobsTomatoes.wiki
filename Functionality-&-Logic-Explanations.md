@@ -13,3 +13,9 @@ Sorting Functionality:
 <img src= "https://user-images.githubusercontent.com/91110170/199346251-01a8ab42-21e6-44ca-9fe6-461a08771043.png" width="200" height="150">
 
 - The sorting menu that is positioned in the top right of the activities that require sorting (ingredients & recipes), are clickable drop down menus that will include the two sorting methods (alphabetical & expiry date). The alphabetical sort will sort from A-Z in a top to bottom fashion and the expiry date sort will sort the ingredients or recipes by the earliest dates at the top to the latest dates at the bottom.
+
+&nbsp;
+
+Homescreen:
+
+<image src = "https://user-images.githubusercontent.com/91110170/199352907-f88e8c80-48d8-4828-ac73-d0ff51890a0a.png">

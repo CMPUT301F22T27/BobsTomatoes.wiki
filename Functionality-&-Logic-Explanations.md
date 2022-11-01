@@ -1,8 +1,6 @@
 **Explanations of the different aspects of the UI Diagrams:**
 
-
+<img src= "https://user-images.githubusercontent.com/91110170/199342815-a7ab200b-ff9f-46dd-91cd-3f900fe14a9b.png" width="70" height="70">
 
 Adding Functionality:
-- The large addition symbol button in the bottom middle of our app design will be used to create new ingredients, recipes, meal plans, and to add ingredients to the shopping list. Once the button is clicked it will provide the options to create one of the previously mentioned items, which the user will then choose, and then the user will need to fill out the details of the specific thing they are creating. If the user chose to create a new ingredient, the user would then be asked to fill in all of the following attributes for the ingredient; it's description, date, location, amount, unit, and category.
-
-![plus](https://user-images.githubusercontent.com/91110170/199342815-a7ab200b-ff9f-46dd-91cd-3f900fe14a9b.png)
+- The large addition symbol button in the bottom middle of our app design will be used to create new ingredients, recipes, meal plans, and to add ingredients to the shopping list. Once the button is clicked it will provide the options to create one of the previously mentioned items, the user will then select one of them to create, and then in a newly opened fragment, will need to fill in the attributes of the specific thing they are creating. For instance, if the user chose to create a new ingredient, the user would then be asked to fill in all of the following attributes for the ingredient; it's description, date, location, amount, unit, and category. After all of the attributes have been filled in by the user, they will press a done button, that will then create the item they created on the respective page for it (i.e. a newly made ingredient will now be viewable on the ingredient page accessible by the navigation taskbar).

@@ -9,7 +9,7 @@ CRC Cards Updated as of (11-01-2022):
 
 * Ingredient Storage
 
-     <img src="https://user-images.githubusercontent.com/113879588/199333609-6c3c2e40-c3c0-4f7a-ad7e-cd2e9908ffb8.png" width="800" height="800">
+     <img src="https://user-images.githubusercontent.com/113879588/199333609-6c3c2e40-c3c0-4f7a-ad7e-cd2e9908ffb8.png" width="600" height="400">
 
 * Recipes
 

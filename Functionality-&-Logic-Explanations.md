@@ -1,6 +1,6 @@
 **Explanations of the different aspects of the UI Diagrams:**
 
-Adding Functionality:
+<h3>Adding Functionality</h3>
 
 <img src= "https://user-images.githubusercontent.com/91110170/199889181-e5778a0c-637f-440f-89bd-2f8b4ba1f76f.png" width="60" height="70">
 
@@ -8,7 +8,7 @@ Adding Functionality:
 
 &nbsp;
 
-Sorting Functionality:
+<h3>Sorting Functionality</h3>
 
 <img src= "https://user-images.githubusercontent.com/91110170/199889834-1b05686c-e9bb-4b6f-a67d-96af99594764.png" width="250" height="120">
 
@@ -16,7 +16,7 @@ Sorting Functionality:
 
 &nbsp;
 
-Homescreen:
+<h3>Homescreen</h3>
 
 <image src= "https://user-images.githubusercontent.com/91110170/199890092-12a16b5c-1a18-4342-8480-34baa9112edf.png" width="250" height="480">
 

@@ -3,24 +3,24 @@ CRC Cards Updated As Of (11-01-2022):
 
 * UI Mockups:
 
-     <img src="https://user-images.githubusercontent.com/113879588/199333100-e0386468-1806-4b7b-8212-c4c099c6c44a.png" width="600" height="310">
+     <img src="" width="600" height="310">
 
 * Ingredient Storage
 
-     <img src="https://user-images.githubusercontent.com/113879588/199333609-6c3c2e40-c3c0-4f7a-ad7e-cd2e9908ffb8.png" width="600" height="400">
+     <img src="https://user-images.githubusercontent.com/91110170/199861808-3731ed03-3ffc-4aad-94e6-2c2061abe448.png" width="600" height="400">
 
 * Recipes
 
-     <img src="https://user-images.githubusercontent.com/113879588/199333796-dd47356d-5c13-4322-94b2-cd0fc731a60b.png" width="600" height="400">
+     <img src="https://user-images.githubusercontent.com/91110170/199861902-2ba96828-ff81-4667-8870-ae701a17a942.png" width="600" height="400">
 
 
 * Meal Plan
 
-     <img src="https://user-images.githubusercontent.com/113879588/199333873-fef18c19-64cd-484c-bf8f-0c7fe829ec4a.png" width="600" height="400">
+     <img src="https://user-images.githubusercontent.com/91110170/199861880-7459e65c-5f51-4564-9460-7194dd218717.png" width="600" height="400">
 
 * Shopping List
 
-     <img src="https://user-images.githubusercontent.com/113879588/199334438-33dab154-1a52-4738-98a2-c297dc0988df.png" width="600" height="400">
+     <img src="https://user-images.githubusercontent.com/91110170/199861936-5c0be956-3b8b-48ee-8896-17a289f1faf9.png" width="600" height="400">
 
 
 

@@ -13,6 +13,7 @@
 - Created basic XML files for all segments
 - Implemented fragments for ingredient storage and recipe
 - Connected database to the database classes, sending and retrieving data to and from the database
+- Connected different activities to work in correlation with each other and each fragment
 - Added sorting features
 - Added JavaDocs and inline comments
 - Implemented testing

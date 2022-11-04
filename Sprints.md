@@ -20,5 +20,5 @@
 - Designed the GitHub wiki page
 - Created UI Mockups
 - Created UML Diagram
-- From the 30th to November 4th, members were working on several aspects of the project to meet the checkpoint 3 requirements
-- One in-person meeting along with meetings every day on Discord spanning at least 30 minutes, with everyone contributing
+- In general during this sprint, members were working on several aspects of the project to meet the checkpoint 3 requirements
+- One in-person meeting this sprint, along with meetings every day of this sprint on Discord spanning at least 30 minutes

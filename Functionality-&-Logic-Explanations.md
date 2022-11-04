@@ -1,4 +1,4 @@
-**Explanations of the different aspects of the UI Diagrams:**
+**Explanations of important aspects of the UI Diagrams:**
 
 <h3>Adding Functionality</h3>
 

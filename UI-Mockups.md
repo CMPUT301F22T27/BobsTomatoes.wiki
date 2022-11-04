@@ -1,6 +1,3 @@
-CRC Cards Updated As Of (11-04-2022): 
-[CRC Maker.pdf](https://github.com/CMPUT301F22T27/BobsTomatoes/files/9935686/CRC.Maker.pdf)
-
 * UI Mockups:
 
      <img src="https://user-images.githubusercontent.com/91110170/199909885-945d0af4-320f-41bd-8d3f-2e35fcbebd90.png" width="900" height="400">

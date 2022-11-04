@@ -20,5 +20,5 @@ CRC Cards Updated As Of (11-01-2022):
 
 * Shopping List
 
-     <img src="https://user-images.githubusercontent.com/91110170/199861936-5c0be956-3b8b-48ee-8896-17a289f1faf9.png" width="900" height="550">
+     <img src="https://user-images.githubusercontent.com/91110170/199882733-fb0b4ee1-60c0-46f1-b899-838408de2553.png" width="900" height="550">
 

@@ -1,6 +1,6 @@
 * UI Mockups:
 
-     <img src="https://user-images.githubusercontent.com/91110170/199909885-945d0af4-320f-41bd-8d3f-2e35fcbebd90.png" width="900" height="400">
+     <img src="https://user-images.githubusercontent.com/91110170/199912868-05e15240-a80c-42de-991e-e02bbdaa90c6.png" width="900" height="400">
 
 * Ingredient Storage
 
@@ -13,9 +13,9 @@
 
 * Meal Plan
 
-     <img src="https://user-images.githubusercontent.com/91110170/199861880-7459e65c-5f51-4564-9460-7194dd218717.png" width="680" height="800">
+     <img src="https://user-images.githubusercontent.com/91110170/199913065-37593512-3b93-4035-84a7-7f4aa75a9a13.png" width="1100" height="800">
 
 * Shopping List
 
-     <img src="https://user-images.githubusercontent.com/91110170/199882733-fb0b4ee1-60c0-46f1-b899-838408de2553.png" width="900" height="550">
+     <img src="https://user-images.githubusercontent.com/91110170/199911555-26b031b9-8de0-47b2-95a9-f6adbd7bf1bd.png" width="830" height="550">
 

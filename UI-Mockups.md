@@ -8,12 +8,12 @@
 
 * Recipes
 
-     <img src="https://user-images.githubusercontent.com/91110170/199880364-48b074cf-6c45-4b16-a120-d4ce67dca068.png" width="1300" height="850">
+     <img src="https://user-images.githubusercontent.com/91110170/199880364-48b074cf-6c45-4b16-a120-d4ce67dca068.png" width="1350" height="850">
 
 
 * Meal Plan
 
-     <img src="https://user-images.githubusercontent.com/91110170/199913065-37593512-3b93-4035-84a7-7f4aa75a9a13.png" width="1100" height="800">
+     <img src="https://user-images.githubusercontent.com/91110170/199913994-d674e1e0-700a-4281-afd3-f1e472fc8d72.png" width="850" height="800">
 
 * Shopping List
 

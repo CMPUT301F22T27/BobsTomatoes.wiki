@@ -3,7 +3,7 @@ CRC Cards Updated As Of (11-04-2022):
 
 * UI Mockups:
 
-     <img src="https://user-images.githubusercontent.com/91110170/199880775-97e7bccc-73bc-4fe7-8d53-319736d623a7.png" width="900" height="400">
+     <img src="https://user-images.githubusercontent.com/91110170/199909885-945d0af4-320f-41bd-8d3f-2e35fcbebd90.png" width="900" height="400">
 
 * Ingredient Storage
 

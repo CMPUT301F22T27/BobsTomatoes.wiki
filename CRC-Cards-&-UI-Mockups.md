@@ -1,4 +1,4 @@
-CRC Cards Updated As Of (11-01-2022): 
+CRC Cards Updated As Of (11-04-2022): 
 [CRC Maker.pdf](https://github.com/CMPUT301F22T27/BobsTomatoes/files/9935686/CRC.Maker.pdf)
 
 * UI Mockups:

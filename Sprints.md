@@ -21,5 +21,6 @@
 - Created UI Mockups
 - Created UML Diagram
 - Lots of debugging and checks
+- Created, edited, and uploaded all files/images to the GitHub Wiki
 - In general during this sprint, members were working on several aspects of the project to meet the checkpoint 3 requirements
 - One in-person meeting this sprint, along with meetings every day of this sprint on Discord spanning at least 30 minutes

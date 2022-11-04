@@ -11,7 +11,7 @@ CRC Cards Updated As Of (11-01-2022):
 
 * Recipes
 
-     <img src="https://user-images.githubusercontent.com/91110170/199861902-2ba96828-ff81-4667-8870-ae701a17a942.png" width="1200" height="850">
+     <img src="https://user-images.githubusercontent.com/91110170/199861902-2ba96828-ff81-4667-8870-ae701a17a942.png" width="1250" height="850">
 
 
 * Meal Plan

@@ -4,11 +4,11 @@
 
 * Ingredient Storage
 
-     <img src="https://user-images.githubusercontent.com/91110170/199861808-3731ed03-3ffc-4aad-94e6-2c2061abe448.png" width="1300" height="850">
+     <img src="https://user-images.githubusercontent.com/91110170/199861808-3731ed03-3ffc-4aad-94e6-2c2061abe448.png" width="1500" height="850">
 
 * Recipes
 
-     <img src="https://user-images.githubusercontent.com/91110170/199880364-48b074cf-6c45-4b16-a120-d4ce67dca068.png" width="1350" height="850">
+     <img src="https://user-images.githubusercontent.com/91110170/199880364-48b074cf-6c45-4b16-a120-d4ce67dca068.png" width="1550" height="850">
 
 
 * Meal Plan

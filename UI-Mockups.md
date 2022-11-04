@@ -8,7 +8,7 @@
 
 * Recipes
 
-     <img src="https://user-images.githubusercontent.com/91110170/199880364-48b074cf-6c45-4b16-a120-d4ce67dca068.png" width="1550" height="850">
+     <img src="https://user-images.githubusercontent.com/91110170/199880364-48b074cf-6c45-4b16-a120-d4ce67dca068.png" width="1650" height="850">
 
 
 * Meal Plan

@@ -16,7 +16,7 @@
 - Connected different activities to work in correlation with each other and each fragment
 - Added sorting features
 - Added JavaDocs and inline comments
-- Implemented testing
+- Implemented intent testing and unit testing
 - Designed the GitHub wiki page
 - Created UI Mockups
 - Created UML Diagram

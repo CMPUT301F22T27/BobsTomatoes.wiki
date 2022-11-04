@@ -4,10 +4,29 @@ Welcome to BobsTomatoes Wiki page!
 
 * Members:
 
-  * giang1
-  * jkhennig
-  * jggeiger
-  * cchong1
-  * zgillani
-  * jlee11
-
+<table>
+  <tr>
+    <th>CCID:</th>
+    <th>GitHub User:</th>
+  </tr>
+  <tr>
+    <th>giang1</th>
+    <th>ggiang1</th>
+  </tr>
+  <tr>
+    <th>jkhennig</th>
+    <th>J-101</th>
+  </tr>
+  <tr>
+    <th>cchong1</th>
+    <th>colinchong1</th>
+  </tr>
+  <tr>
+    <th>zgillani</th>
+    <th>zahragi11ani</th>
+  </tr>
+  <tr>
+    <th>jlee11</th>
+    <th>RedhawkPhyre</th>
+  </tr>
+</table>

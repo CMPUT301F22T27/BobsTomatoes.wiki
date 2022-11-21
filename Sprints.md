@@ -95,5 +95,16 @@
 - Implemented Picture in Recipes, DB and RecyclerView
 - Fixed bugs in sorting
 - Fixed highlighting ingredients being added to recipes
+*User Stories completed in this Sprint:*
+<table>
+  <tr>
+    <th>User Story</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <th>US 02.01.01</th>
+    <th>As a meal planner, I want to add a recipe, with title, preparation time, number of servings, recipe category, comments, photograph, and list of ingredients.</th>
+  </tr>
+</table>
 
 ### Sprint 5: November 20th - November 28th, 2022

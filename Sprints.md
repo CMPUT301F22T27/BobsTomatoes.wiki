@@ -25,6 +25,67 @@
 - In general during this sprint, members were working on several aspects of the project to meet the checkpoint 3 requirements
 - One in-person meeting this sprint, along with meetings every day of this sprint on Discord spanning at least 30 minutes
 
+
+*User Stories completed in this Sprint:*
+<table>
+  <tr>
+    <th>User Story</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <th>US 01.01.01</th>
+    <th>As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category.</th>
+  </tr>
+  <tr>
+    <th>US 01.02.01</th>
+    <th>As a meal planner, I want to view an ingredient and its details.</th>
+  </tr>
+  <tr>
+    <th>US 01.03.01</th>
+    <th>As a meal planner, I want to edit the details of an ingredient.</th>
+  </tr>
+  <tr>
+    <th>US 01.04.01</th>
+    <th>As a meal planner, I want to delete an ingredient.</th>
+  </tr>
+  <tr>
+    <th>US 01.05.01</th>
+    <th>As a meal planner, I want to see a list of my ingredients.</th>
+  </tr>
+  <tr>
+    <th>US 01.06.01</th>
+    <th>As a meal planner, I want to sort the list of ingredients by description, best before date, location, and ingredient category.</th>
+  </tr>
+  <tr>
+    <th>US 02.02.01</th>
+    <th>As a meal planner, I want to add an ingredient to a recipe, with a brief description, amount, unit, and ingredient category.</th>
+  </tr>
+  <tr>
+    <th>US 02.03.01</th>
+    <th>As a meal planner, I want to delete an ingredient from a recipe.</th>
+  </tr>
+  <tr>
+    <th>US 02.04.01</th>
+    <th>As a meal planner, I want to view a recipe and its details.</th>
+  </tr>
+  <tr>
+    <th>US 02.05.01</th>
+    <th>As a meal planner, I want to edit the details of a recipe, including the ingredients.</th>
+  </tr>
+  <tr>
+    <th>US 02.06.01</th>
+    <th>As a meal planner, I want to delete a recipe.</th>
+  </tr>
+  <tr>
+    <th>US 02.07.01</th>
+    <th>As a meal planner, I want to see a list of my recipes.</th>
+  </tr>
+  <tr>
+    <th>US 02.08.01</th>
+    <th>As a meal planner, I want to sort the list of recipes by title, preparation time, number of servings, or recipe category.</th>
+  </tr>
+</table>
+
 ### Sprint 4: November 10th - November 20th, 2022
 - Implemented RecyclerViews (revamping current app)
 - Created calendar for MealPlan

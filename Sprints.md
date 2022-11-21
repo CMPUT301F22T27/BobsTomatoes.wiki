@@ -24,3 +24,14 @@
 - Created, edited, and uploaded all files/images to the GitHub Wiki
 - In general during this sprint, members were working on several aspects of the project to meet the checkpoint 3 requirements
 - One in-person meeting this sprint, along with meetings every day of this sprint on Discord spanning at least 30 minutes
+
+### Sprint 4: November 10th - November 20th, 2022
+- Implemented RecyclerViews (revamping current app)
+- Created calendar for MealPlan
+- Made app a lot cleaner, visually appealing
+- Revamped default button layouts
+- Made title of each screen look better
+- Implemented Picture in Recipes, DB and RecyclerView
+- Fixed bugs in sorting
+
+### Sprint 5: November 20th - November 28th, 2022

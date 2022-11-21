@@ -86,6 +86,7 @@
 </table>
 
 ### Sprint 4: November 10th - November 20th, 2022
+- Delegated out next tasks to each group member (everyone has clear & defined tasks)
 - Implemented RecyclerViews (revamping current app)
 - Created calendar for MealPlan
 - Made app a lot cleaner, visually appealing
@@ -93,7 +94,8 @@
 - Made title of each screen look better
 - Implemented Picture in Recipes, DB and RecyclerView
 - Fixed bugs in sorting
-- Fixed highlighting ingredients being added to recipes
+- Fixed highlighting of ingredients that are being added to recipes
+- Two in-person meetings this sprint, along with meetings most days of this sprint on Discord spanning at least 30 minutes
 
 *User Stories completed in this Sprint:*
 <table>
@@ -108,3 +110,9 @@
 </table>
 
 ### Sprint 5: November 20th - November 28th, 2022
+To Do:
+- Finish Meal Plan & Shopping List
+- Finish testing
+- Progress Bar
+- Revamp UI
+- Update UML

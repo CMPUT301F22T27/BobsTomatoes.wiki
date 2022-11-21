@@ -109,7 +109,7 @@
   </tr>
 </table>
 
-### Sprint 5: November 20th - November 28th, 2022
+### Sprint 5: November 21st - November 28th, 2022
 To Do:
 - Finish Meal Plan & Shopping List
 - Finish testing

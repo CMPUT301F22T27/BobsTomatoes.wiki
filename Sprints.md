@@ -33,5 +33,6 @@
 - Made title of each screen look better
 - Implemented Picture in Recipes, DB and RecyclerView
 - Fixed bugs in sorting
+- Fixed highlighting ingredients being added to recipes
 
 ### Sprint 5: November 20th - November 28th, 2022

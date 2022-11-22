@@ -116,3 +116,42 @@ To Do:
 - Progress Bar
 - Revamp UI
 - Update UML
+
+*User Stories to complete in this Sprint:*
+<table>
+  <tr>
+    <th>User Story</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <th>US 03.01.01</th>
+    <th>As a meal planner, I want to make a meal plan, for several upcoming days of meals, based on choosing from my recipes or individually from my ingredient storage.</th>
+  </tr>
+  <tr>
+    <th>US 03.02.01</th>
+    <th>As a meal planner, I want to scale my recipes to adjust the number of servings for the meal plan.</th>
+  </tr>
+  </tr>
+  <tr>
+    <th>US 04.01.01</th>
+    <th>As a meal planner, I want to view a shopping list of ingredients that I need to buy, based on my ingredient storage and meal plan.</th>
+  </tr>
+  </tr>
+  <tr>
+    <th>US 04.02.01</th>
+    <th>As a meal planner, I want each ingredient on the shopping list to show its description, amount, unit, and ingredient category.</th>
+  </tr>
+  </tr>
+  <tr>
+    <th>US 04.03.01</th>
+    <th>As a meal planner, I want to sort the shopping list of ingredients by description or  category.</th>
+  </tr>
+  <tr>
+    <th>US 04.04.01</th>
+    <th>As a meal planner, I want to note that I have picked up an ingredient on the shopping list.</th>
+  </tr>
+  <tr>
+    <th>US 04.05.01</th>
+    <th>As a meal planner, I want to add ingredients I have picked up to my ingredient storage, reminding me to complete details like location, actual amount, and unit.</th>
+  </tr>
+</table>

@@ -12,7 +12,7 @@
 
 <img src= "https://user-images.githubusercontent.com/91110170/203129553-587406ed-8ee2-458b-99f0-f407826973d4.png" width="280" height="150">
 
-- The sorting menu is positioned in the top right of the activities that require sorting (ingredients & recipes). They are clickable drop down menus that will include the required sorting methods. All strings will be sorted alphabetically, all integers will be sorted highest to lowest, and the dates will be sorted by the earliest date to the latest date.
+- The sorting menu is positioned in the top right of the activities that require sorting (ingredients & recipes). They are clickable drop down menus that will include the required sorting methods. All strings will be sorted alphanumerically, all integers will be sorted highest to lowest, and the dates will be sorted by the earliest date to the latest date.
 
 &nbsp;
 

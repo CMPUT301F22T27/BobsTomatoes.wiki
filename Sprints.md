@@ -110,7 +110,6 @@
 </table>
 
 ### Sprint 5: November 21st - November 28th, 2022
-To Do:
 - Finished meal plan and shopping list functionality
 - Got highlighting for meal plan working
 - Set up sorting for shopping list

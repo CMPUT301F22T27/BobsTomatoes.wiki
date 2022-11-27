@@ -111,13 +111,28 @@
 
 ### Sprint 5: November 21st - November 28th, 2022
 To Do:
-- Finish Meal Plan & Shopping List
-- Finish testing
-- Progress Bar
-- Revamp UI
-- Update UML
+- Finished meal plan and shopping list functionality
+- Got highlighting for meal plan working
+- Set up sorting for shopping list
+- Made adding pictures work with actual Android devices (add a picture from camera roll or take a picture)
+- Added loading bars (shows when loading in data from database)
+- Implemented DatePicker into Ingredient fragment
+- Implemented RadioButtons into Ingredient & ShoppingList fragments
+- Additional highlight fixes on Recipe
+- Added error checking on all of the fragments
+- Continued to improve visuals and aesthetics of the overall app
+- Revamped UI mockups to match app changes
+- Updated the GitHub wiki page
+- Tons of debugging and checks
+- Three in-person meetings this sprint, along with meetings every day of this sprint on Discord that were a minimum of 3 hours long, occasionally much longer
 
-*User Stories to complete in this Sprint:*
+In progress:
+- Created, edited, and uploaded all new files/images to the GitHub Wiki
+- Finished Unit & Intent testing
+- Updated UML
+- Added JavaDocs and inline comments
+
+*User Stories completed in this Sprint:*
 <table>
   <tr>
     <th>User Story</th>

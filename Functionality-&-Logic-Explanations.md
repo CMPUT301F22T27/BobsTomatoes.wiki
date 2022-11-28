@@ -33,5 +33,12 @@
 
 &nbsp;
 
+<h3>Shopping List Activity</h3>
+
+<image src= "https://user-images.githubusercontent.com/91110170/204394050-38a5881b-ba5c-4d94-8c66-d0c41f8bb815.png" width="150" height="150">
+
+- The "Amount Bought" in the shopping list, is the amount of the ingredient that will be bought if the add button is pressed. Therefore it will always start at zero when the activity is opened. The "Amount Needed" is the difference in the amount in the ingredient storage and the amount needed for the meal plan.
+
+&nbsp;
 
 Additional information on how to use the app can be found in the UI Mockups.

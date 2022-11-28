@@ -1,6 +1,6 @@
 * UI Mockups:
 
-     <img src="https://user-images.githubusercontent.com/91110170/204363678-ce595988-965e-47cf-9309-bf1f3f18b75f.png" width="900" height="350">
+     <img src="https://user-images.githubusercontent.com/91110170/204396963-eef4a961-cf2e-43a8-8d5c-12fc93108359.png" width="900" height="350">
 
 * Ingredient Storage
 

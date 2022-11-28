@@ -28,7 +28,8 @@
 
 <image src= "https://user-images.githubusercontent.com/113879588/204378060-ae105ca0-18ea-48c6-a3ae-0eb2ed727cda.png" width="300" height="480">
 
-- We do not allow the user to edit an ingredient name because our database is synced across recipes and meal plan databases. It really does not make sense for someone to change a banana to an apple and then a recipe would no longer have bananas. We do allow recipe names to be changed however because we believe no one would make a recipe with burger ingredients simply to change it to being noodle soup.
+- We do not allow the user to edit an ingredient name because our database is synced across recipes and meal plan databases. For example, if someone changed the ingredient name banana to pears, all recipes and meal plans that contain the banana ingredient would change to pears. Thus we believe we should not allow a user to change the ingredient name.
+- We do allow recipe names to be changed however because we believe no one would make a recipe with burger ingredients simply to change it to being noodle soup.
 
 &nbsp;
 

@@ -13,7 +13,7 @@
 
 * Meal Plan
 
-     <img src="https://user-images.githubusercontent.com/91110170/204372075-28ca8773-4b7a-4220-b741-365e388f4bee.png" width="900" height="820">
+     <img src="https://user-images.githubusercontent.com/91110170/204375339-c8188c25-05b2-414c-b38e-a8f817161ca6.png" width="900" height="850">
 
 * Shopping List
 

@@ -123,13 +123,11 @@
 - Revamped UI mockups to match app changes
 - Updated the GitHub wiki page
 - Tons of debugging and checks
-- Three in-person meetings this sprint, along with meetings every day of this sprint on Discord that were a minimum of 3 hours long, occasionally much longer
-
-In progress:
-- Created, edited, and uploaded all new files/images to the GitHub Wiki
 - Finished Unit & Intent testing
 - Updated UML
+- Created, edited, and uploaded all new files/images to the GitHub Wiki
 - Added JavaDocs and inline comments
+- Three in-person meetings this sprint, along with meetings every day of this sprint on Discord that were a minimum of 3 hours long, occasionally much longer
 
 *User Stories completed in this Sprint:*
 <table>

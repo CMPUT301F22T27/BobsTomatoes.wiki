@@ -24,4 +24,13 @@
 
 &nbsp;
 
+<h3>Ingredient Fragment</h3>
+
+<image src= "https://user-images.githubusercontent.com/113879588/204378060-ae105ca0-18ea-48c6-a3ae-0eb2ed727cda.png" width="300" height="480">
+
+- We do not allow the user to edit an ingredient name because our database is synced across recipes and meal plan database. It really does not make sense for someone to change a banana to an apple and then a recipe would no longer have bananas. We do allow recipe names to be changed however because we believe no one would make a recipe with burger ingredients simply to change it to being noodle soup
+
+&nbsp;
+
+
 Additional information on how to use the app can be found in the UI Mockups.

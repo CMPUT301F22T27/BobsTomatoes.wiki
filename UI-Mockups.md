@@ -4,18 +4,18 @@
 
 * Ingredient Storage
 
-     <img src="https://user-images.githubusercontent.com/91110170/204363989-89625aa2-3ed9-4700-942e-1a9c65394a30.png" width="1000" height="1030">
+     <img src="https://user-images.githubusercontent.com/91110170/204371688-d3a85f69-915a-49b8-a448-9a8c9162a649.png" width="1000" height="1030">
 
 * Recipes
 
-     <img src="https://user-images.githubusercontent.com/91110170/204364562-976b8349-7b8c-4d52-91c1-87e7cbad80aa.png" width="1000" height="1400">
+     <img src="https://user-images.githubusercontent.com/91110170/204371995-005004b8-9232-4e76-80ee-9bfbb9315dd0.png" width="1000" height="1400">
 
 
 * Meal Plan
 
-     <img src="https://user-images.githubusercontent.com/91110170/204359308-3905012e-790a-41a3-bc04-a8def9094d42.png" width="850" height="800">
+     <img src="https://user-images.githubusercontent.com/91110170/204372075-28ca8773-4b7a-4220-b741-365e388f4bee.png" width="1000" height="1050">
 
 * Shopping List
 
-     <img src="https://user-images.githubusercontent.com/91110170/204364874-83434419-220d-41b2-9326-59b2a71d613d.png" width="1000" height="880">
+     <img src="https://user-images.githubusercontent.com/91110170/204372131-7c2b48e7-8cd7-4c89-aa44-973194b89f97.png" width="1000" height="880">
 

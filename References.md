@@ -9,3 +9,5 @@ https://www.youtube.com/watch?v=gVlr9W_WM58&ab_channel=ProgrammingWizardsTV
 https://firebase.google.com/docs/firestore/manage-data/transactions
 
 https://www.youtube.com/watch?v=Ba0Q-cK1fJo
+
+https://github.com/codeWithCal/CalendarTutorialAndroidStudio

@@ -1,21 +1,21 @@
 * UI Mockups:
 
-     <img src="https://user-images.githubusercontent.com/91110170/200076822-6fac9c4d-4646-4377-9990-1b3215c0bd4e.png" width="900" height="400">
+     <img src="https://user-images.githubusercontent.com/91110170/204363678-ce595988-965e-47cf-9309-bf1f3f18b75f.png" width="1100" height="500">
 
 * Ingredient Storage
 
-     <img src="https://user-images.githubusercontent.com/91110170/199861808-3731ed03-3ffc-4aad-94e6-2c2061abe448.png" width="1500" height="750">
+     <img src="https://user-images.githubusercontent.com/91110170/204363989-89625aa2-3ed9-4700-942e-1a9c65394a30.png" width="1070" height="1100">
 
 * Recipes
 
-     <img src="https://user-images.githubusercontent.com/91110170/199880364-48b074cf-6c45-4b16-a120-d4ce67dca068.png" width="1650" height="750">
+     <img src="https://user-images.githubusercontent.com/91110170/204364562-976b8349-7b8c-4d52-91c1-87e7cbad80aa.png" width="1070" height="1430">
 
 
 * Meal Plan
 
-     <img src="https://user-images.githubusercontent.com/91110170/199913994-d674e1e0-700a-4281-afd3-f1e472fc8d72.png" width="850" height="800">
+     <img src="https://user-images.githubusercontent.com/91110170/204359308-3905012e-790a-41a3-bc04-a8def9094d42.png" width="850" height="800">
 
 * Shopping List
 
-     <img src="https://user-images.githubusercontent.com/91110170/200076868-d0eb676f-a31e-4ede-adea-4597007201f8.png" width="830" height="550">
+     <img src="https://user-images.githubusercontent.com/91110170/204364874-83434419-220d-41b2-9326-59b2a71d613d.png" width="1070" height="950">
 

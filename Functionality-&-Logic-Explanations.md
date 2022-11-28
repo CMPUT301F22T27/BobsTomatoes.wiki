@@ -21,3 +21,7 @@
 <image src= "https://user-images.githubusercontent.com/91110170/203128093-1a6f6d2d-2c72-4286-8560-1fd69527d038.png" width="250" height="480">
 
 - App opens on the calendar of the meal plan, which has clickable days on it that show whether or not a meal plan exists on that day. A day with a meal plan on it can be clicked and the meal plan can then be viewed.
+
+&nbsp;
+
+Additional information on how to use the app can be found in the UI Mockups.

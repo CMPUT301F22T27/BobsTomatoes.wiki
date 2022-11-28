@@ -114,7 +114,7 @@
 - Got highlighting for meal plan working
 - Set up sorting for shopping list
 - Made adding pictures work with actual Android devices (add a picture from camera roll or take a picture)
-- Added loading bars (shows when loading in data from database)
+- Added loading dialog (shows when loading in data from database)
 - Implemented DatePicker into Ingredient fragment
 - Implemented RadioButtons into Ingredient & ShoppingList fragments
 - Additional highlight fixes on Recipe

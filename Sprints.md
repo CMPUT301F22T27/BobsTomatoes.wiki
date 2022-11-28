@@ -127,6 +127,7 @@
 - Updated UML
 - Created, edited, and uploaded all new files/images to the GitHub Wiki
 - Added JavaDocs and inline comments
+- Removed excess and unused code
 - Three in-person meetings this sprint, along with meetings every day of this sprint on Discord that were a minimum of 3 hours long, occasionally much longer
 
 *User Stories completed in this Sprint:*

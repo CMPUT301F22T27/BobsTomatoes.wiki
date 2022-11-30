@@ -26,7 +26,7 @@
 
 <h3>Ingredient Fragment</h3>
 
-<image src= "https://user-images.githubusercontent.com/113879588/204378060-ae105ca0-18ea-48c6-a3ae-0eb2ed727cda.png" width="300" height="480">
+<image src= "https://user-images.githubusercontent.com/113879588/204378060-ae105ca0-18ea-48c6-a3ae-0eb2ed727cda.png" width="320" height="480">
 
 - We do not allow the user to edit an ingredient name because our database is synced across recipes and meal plan databases. For example, if someone changed the ingredient name banana to pears, all recipes and meal plans that contain the banana ingredient would change to pears. Thus we believe we should not allow a user to change the ingredient name.
 - We do allow recipe names to be changed however because we believe no one would make a recipe with burger ingredients simply to change it to being noodle soup.
@@ -35,7 +35,7 @@
 
 <h3>Shopping List Activity</h3>
 
-<image src= "https://user-images.githubusercontent.com/91110170/204394050-38a5881b-ba5c-4d94-8c66-d0c41f8bb815.png" width="150" height="150">
+<image src= "https://user-images.githubusercontent.com/91110170/204875401-905950cb-3f4c-421c-a29b-a6cfba704a71.png" width="180" height="150">
 
 - The "Amount Bought" in the shopping list, is the amount of the ingredient that will be bought if the add button is pressed. Therefore it will always start at zero when the activity is opened. The "Amount Needed" is the difference in the amount in the ingredient storage and the amount needed for the meal plan.
 
